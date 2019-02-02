@@ -1,4 +1,5 @@
-## Home
+## Volte Wiki
+
 * [Home](https://github.com/GreemDev/Volte/wiki)
 
 - Selfhost
