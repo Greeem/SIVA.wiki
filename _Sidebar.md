@@ -1,6 +1,6 @@
-## Volte Wiki
+# Volte Wiki
 
-* [Home](https://github.com/GreemDev/Volte/wiki)
+### [Home](https://github.com/GreemDev/Volte/wiki)
 
 - Selfhost
   - [Windows](https://github.com/GreemDev/Volte/wiki/Windows)
