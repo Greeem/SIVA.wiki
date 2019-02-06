@@ -8,6 +8,8 @@ What can the bot do? This stuff!
   - Welcome new people when they join your server. Completely customizable!
 - Antilink       
   - Prevent people from advertising their Discord servers.
+- Mass Mention Checks
+  - Delete messages containing @everyone, @here, or more than 10 mentions.
 - Moderation     
   - Ban, Kick, Softban, and more! Manage your members.
 - Blacklist      
