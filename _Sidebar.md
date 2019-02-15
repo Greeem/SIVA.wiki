@@ -3,7 +3,8 @@
 
 ### [Home](https://github.com/GreemDev/Volte/wiki)
 
+- [Features](https://github.com/GreemDev/Volte/wiki/Features)
+
 - Selfhost
   - [Windows](https://github.com/GreemDev/Volte/wiki/Windows)
-  - Linux
-    - [Ubuntu](https://github.com/GreemDev/Volte/wiki/Ubuntu)
+  - [Ubuntu](https://github.com/GreemDev/Volte/wiki/Ubuntu)
