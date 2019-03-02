@@ -1,5 +1,5 @@
 # Volte Wiki
-<img src="https://assets.greemdev.net/Volte.png" width="120" height="120" />
+<img src="https://assets.greemdev.net/Volte.png" width="320" height="320" />
 
 ### [Home](https://github.com/GreemDev/Volte/wiki)
 
