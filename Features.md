@@ -18,7 +18,7 @@ What can the bot do? This stuff!
   - Create a list of roles that members can give themselves at will.
 - Tags
   - Create tags to show users information!
-- Leveling       
-  - Let users level up just by chatting. (Bot-wide, not server independent)
 - Utility        
   - Create polls, show someone's avatar, submit feedback for Volte, and more.
+- Verification
+  - Create a message that users need to react to that gives them a set role.
