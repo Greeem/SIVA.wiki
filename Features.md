@@ -20,5 +20,3 @@ What can the bot do? This stuff!
   - Create tags to show users information!
 - Utility        
   - Create polls, show someone's avatar, submit feedback for Volte, and more.
-- Verification
-  - Create a message that users need to react to that gives them a set role.
