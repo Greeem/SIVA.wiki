@@ -11,9 +11,10 @@ Contributing Commands:
   - Completely unrelated commands need to be in their own file.
 - Make them partial classes of the Module they belong to.
 - Command methods MUST have a name, relevant aliases, a Description, and a Usage remark even if it doesn't take any arguments.
-- Command method must be `<CommandName>Async` and be a public async method returning [System.Threading.Tasks.Task](https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=netcore-2.1).
-  - If a command method doesn't do anything asynchronously, it may not be async. It needs to return a Task.CompletedTask if that is the case.
-- If a command is in the Moderator or Admin/ServerAdmin module, you must use the `RequireGuildModerator` or `RequireGuildAdmin` attribute (respectively).
+- Command method must be `<CommandName>Async` and be a public async method returning [Task](https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=netcore-2.1).
+  - If a command method doesn't do anything asynchronously, it may not be async. It needs to return a `Task.CompletedTask` if that is the case.
+- If a command is in the Moderator or Admin/AdminUtility module, you must use the `RequireGuildModerator` or `RequireGuildAdmin` attribute (respectively).
   - If the bot is doing any admin actions you must also include the `RequireBotGuildPermission` or `RequireBotChannelPermission` attribute.
+- If a command is in the BotOwner module, you must use the `RequireBotOwner` attribute. Do **NOT** use Discord.Net's `RequireOwner`, as that performs REST requests to get the *application owner* and not the owner defined in the config.
 
 An example of a fully-compliant command can be found [here](https://github.com/GreemDev/Volte/blob/rewrite/Volte/Core/Commands/Modules/Utility/BigEmojiCommand.cs).
