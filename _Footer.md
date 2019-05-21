@@ -1,1 +1,1 @@
-Not finding anything you're looking for? Feel free to join [Volte's Discord Server](https://greemdev.net/Discord) for help or questions!
+Not finding anything you're looking for? Feel free to join [Volte's Discord Server](https://discord.gg/H8bcFr2) for help or questions!
