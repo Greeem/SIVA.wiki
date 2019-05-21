@@ -1,3 +1,7 @@
+# Done this kinda thing before?
+Volte is an everyday .NET Core app on .NET Core >=2.2.
+
+# Need help?
 Install the .NET Core Runtime for your version of Ubuntu:
 
 - For Ubuntu 18.04:
