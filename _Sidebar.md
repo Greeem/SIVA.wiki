@@ -10,4 +10,4 @@
   - Selfhost
     - [Windows](https://github.com/GreemDev/Volte/wiki/Windows)
     - [Ubuntu](https://github.com/GreemDev/Volte/wiki/Ubuntu)
-  - [Dependency Injection](https://unused)
+  - [Dependency Injection](https://github.com/GreemDev/Volte/wiki/Dependency-Injection)
