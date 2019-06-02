@@ -1,6 +1,6 @@
 Dependency Injection is a core part of Volte. It handles instantiation of Volte's Services automatically and passes around a single instance for reuse.
 
-Volte already has an `[IServiceProvider](https://docs.microsoft.com/en-us/dotnet/api/system.iserviceprovider?view=netframework-4.8)`. To add a Service into Volte's `ServiceProvider`, you should use the `ServiceAttribute` attribute. This attribute follows the signature `[Service(string name, string purpose)]`. `name` is the name of the Service, and `purpose` is the purpose of the service, essentially explaining what it does. Note that purpose isn't used yet; but it will be in the future so you should specify it anyways.
+Volte already has an [`IServiceProvider`](https://docs.microsoft.com/en-us/dotnet/api/system.iserviceprovider?view=netframework-4.8). To add a Service into Volte's `ServiceProvider`, you should use the `ServiceAttribute` attribute. This attribute follows the signature `[Service(string name, string purpose)]`. `name` is the name of the Service, and `purpose` is the purpose of the service, essentially explaining what it does. Note that purpose isn't used yet; but it will be in the future so you should specify it anyways.
 
 Example: 
 ```cs
