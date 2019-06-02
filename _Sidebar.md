@@ -6,6 +6,8 @@
 - [Features](https://github.com/GreemDev/Volte/wiki/Features)
 - [Contributing](https://github.com/GreemDev/Volte/wiki/Contributing)
 - [Setting Volte Up](https://github.com/GreemDev/Volte/wiki/Setting-Volte-Up)
-- Selfhost
-  - [Windows](https://github.com/GreemDev/Volte/wiki/Windows)
-  - [Ubuntu](https://github.com/GreemDev/Volte/wiki/Ubuntu)
+- Developers
+  - Selfhost
+    - [Windows](https://github.com/GreemDev/Volte/wiki/Windows)
+    - [Ubuntu](https://github.com/GreemDev/Volte/wiki/Ubuntu)
+  - [Dependency Injection](https://unused)
