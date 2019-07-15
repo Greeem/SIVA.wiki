@@ -4,7 +4,10 @@ If you want to make a breaking change, e.g. renaming a DiscordServer property na
 If I say no, then the best idea is for you to not make that pull request, as the changes won't be accepted.
 Chances are, that if I say no I'm already planning to make it myself or I don't want it in the bot.
 
-There are some very basic contributing guidelines.
+## Do not make a Pull Request that completely nukes a dependency. 
+I.e. do not make a PR that removes Qmmands entirely because Discord.Commands exists. Hint: there's a reason why I don't use Discord.Commands.
+
+
 ## Contributing Commands:
 - File name must be `<CommandName>Command`.
 - File name must be, if multiple commands are in that file, `<CommandGroupName>Commands`.
