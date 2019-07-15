@@ -20,4 +20,4 @@ I.e. do not make a PR that removes Qmmands entirely because Discord.Commands exi
   - If the bot is doing any admin actions you must also include the `RequireBotGuildPermission` or `RequireBotChannelPermission` attribute.
 - If a command is in the BotOwner module, you must use the `RequireBotOwner` attribute. Do **NOT** use Discord.Net's `RequireOwner`, as that performs REST requests to get the *application owner* and not the owner defined in the config.
 
-An example of a fully-compliant command can be found [here](https://github.com/GreemDev/Volte/blob/rewrite/Volte/Core/Commands/Modules/Utility/BigEmojiCommand.cs).
+An example of a fully-compliant command can be found [here](https://github.com/GreemDev/Volte/blob/v2/src/Commands/Modules/Utility/BigEmojiCommand.cs).
