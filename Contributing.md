@@ -5,7 +5,7 @@ If I say no, then the best idea is for you to not make that pull request, as the
 Chances are, that if I say no I'm already planning to make it myself or I don't want it in the bot.
 
 ## Do not make a Pull Request that completely nukes a dependency. 
-I.e. do not make a PR that removes Qmmands entirely because Discord.Commands exists. Hint: there's a reason why I don't use Discord.Commands.
+I.e. do not make a PR that removes Qmmands entirely because Discord.Commands exists. Hint: there's a reason why I don't use Discord.Commands. Plus, Discord.Commands was removed as a dependency in `V3.x`.
 
 
 ## Contributing Commands:
