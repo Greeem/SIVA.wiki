@@ -9,5 +9,5 @@
 - Developers
   - Selfhost
     - [Windows](https://github.com/GreemDev/Volte/wiki/Windows)
-    - [Linux](https://github.com/GreemDev/Volte/wiki/Ubuntu)
+    - [Linux](https://github.com/GreemDev/Volte/wiki/Linux)
   - [Dependency Injection](https://github.com/GreemDev/Volte/wiki/Dependency-Injection)
