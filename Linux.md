@@ -1,3 +1,5 @@
+As of the Volte V3.x release; you should be able to run Volte on ANY Linux distro!
+
 # Done this kinda thing before?
 Volte is a self-contained .NET Core 3.0 preview app, targeting Linux as a native executable.
 
