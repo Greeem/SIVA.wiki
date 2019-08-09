@@ -1,11 +1,23 @@
-Dependency Injection is a core part of Volte. It handles instantiation of Volte's Services automatically and passes around a single instance for reuse.
+Dependency Injection is a core part of Volte. It handles instantiation of Volte's Services automatically and passes around a single instance for reuse, reducing static abuse.
 
-Volte already has an [`IServiceProvider`](https://docs.microsoft.com/en-us/dotnet/api/system.iserviceprovider?view=netframework-4.8). To add a Service into Volte's `ServiceProvider`, you should use the `ServiceAttribute` attribute. This attribute follows the signature `[Service(string name, string purpose)]`. `name` is the name of the Service, and `purpose` is the purpose of the service, essentially explaining what it does. Note that purpose isn't used yet; but it will be in the future so you should specify it anyways.
+Volte already has an [`IServiceProvider`](https://docs.microsoft.com/en-us/dotnet/api/system.iserviceprovider?view=netframework-4.8). To add a Service into Volte's `ServiceProvider`, you should use the `VolteService` or `VolteEventService` base class. `VolteEventService` has a forced-overridable method, `DoAsync(EventArgs)`, this is to allow basic polymorphism. `VolteService` is used for services that do not act on one single event; like the [`WelcomeService`](https://github.com/GreemDev/Volte/blob/v3/src/Services/WelcomeService.cs) or 
+[`DatabaseService`](https://github.com/GreemDev/Volte/blob/v3/src/Services/DatabaseService.cs).
 
 Example: 
 ```cs
-[Service("Music", "The main Service for handling music playback, queuing, and more.")] 
-public sealed class MusicService {}
+public sealed class MusicService : VolteService {}
+```
+or
+```cs
+public sealed class ThisHandlesSomeGatewayEventService : VolteEventService 
+{
+    public async Task DoAsync(EventArgs args)
+        => await SomeEventAsync(args.Cast<SomeVolteEventArgClass>()); //cast event args as the base class just uses the System.EventArgs base type
+                                                                      //object#Cast<T>() is a Gommon object extension method
+
+    private async Task SomeEventAsync(SomeVolteEventArgClass args) {} //actual logic here
+
+}
 ```
 
 Services can be under any namespace (however if you're PR'ing then you should put it under `Volte.Services`), as the extension method for adding Services via reflection just checks if the type has the attribute and ignores namespace.
@@ -38,7 +50,7 @@ public partial class UtilityModule : VolteModule
 }
 ```
 Once you do that, you can use the shared instance of ModLogService in your command.
-You can also do constructor injection in commands, but you can **NOT** do property injection in Services.
+You can also do constructor injection in commands, but you can **NOT** do property injection in Services; and you're forced to do constructor injection as shown above.
 
 
 
