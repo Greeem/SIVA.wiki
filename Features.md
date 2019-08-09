@@ -20,3 +20,5 @@ What can the bot do? This stuff!
   - Create tags to show users information!
 - Utility        
   - Create polls, show someone's avatar, submit feedback for Volte, and more.
+- Modlog
+  - Log moderation actions performed by your moderators done through Volte.
