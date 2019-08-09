@@ -9,5 +9,5 @@ Once it's configured, anyone with the proper roles can use their level of comman
 
 You can also set Admin and Mod roles to the same role if you only have one and not the other.
 
-The Bot Owner on any given instance of Volte bypasses all-server level permissions. This *will not* ***ever*** be abused on public Volte, but this bot *is* open-source so I can't speak for instances not operated by GreemDev.
+The Bot Owner on any given instance of Volte bypasses all-server level permissions. This *will not* ***ever*** be abused on public Volte, but this bot *is* open-source so I can't speak for instances not operated by myself (GreemDev).
 Permission bypass used to not exist, but I implemented it as some owners were having trouble with setting up the bot on their server so the bot owner can set it up for them if they want to.
