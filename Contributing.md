@@ -19,8 +19,8 @@ I.e. do not make a PR that removes Qmmands entirely because Discord.Commands exi
   - If a command method doesn't do anything asynchronously, it may not be async. It needs to return a `Task.CompletedTask`, but still be a [Task<T>](https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=netcore-2.1) (where T is [`ActionResult`](https://github.com/GreemDev/Volte/blob/v3/src/Commands/Results/ActionResult.cs)) if that is the case.
 - If a command is in the Moderator or Admin/AdminUtility module, you must use the `RequireGuildModerator` or `RequireGuildAdmin` attribute (respectively).
   - If the bot is doing any admin actions you must also include the `RequireBotGuildPermission` or `RequireBotChannelPermission` attribute.
-- If a command is in the BotOwner module, you must use the `RequireBotOwner` attribute. Do **NOT** use Discord.Net's `RequireOwner`, as that performs REST requests to get the *application owner* and not the owner defined in the config, it also does not work with Qmmands.
+- If a command is in the BotOwner module, you must use the `RequireBotOwner` attribute.
 - Commands must return an ActionResult as of V3. Do so by returning `Ok()`, `BadRequest()`, and `None()`.
-  - You can see the possible parameter values in the source code. None() does not take any arguments, ever.
+  - You can see the possible parameter values in the source code. None() does not take any arguments, ever, unless it's a lambda expression for separate logic.
 
-An example of a fully-compliant command can be found [here](https://github.com/GreemDev/Volte/blob/v2/src/Commands/Modules/Utility/BigEmojiCommand.cs).
+An example of a fully-compliant command can be found [here](https://github.com/Ultz/Volte/blob/v3/src/Commands/Modules/Utility/BigEmojiCommand.cs).
