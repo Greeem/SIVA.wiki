@@ -1,5 +1,5 @@
 # Done this kinda thing before?
-Volte is a self-contained .NET Core 3.0 preview app.
+Volte is a self-contained, single-file .NET Core 3.0 app.
 
 # Need help?
-All you'll need to do is download the .zip for Windows from the latest V3.x release and double-click the executable; and then you're done!
+All you'll need to do is download the executable for Windows (Volte.exe) from the latest release and double-click the executable. You're done!
