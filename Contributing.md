@@ -13,6 +13,7 @@ I.e. do not make a PR that removes Qmmands entirely because Discord.Commands exi
 - File name must be, if multiple commands are in that file, `<CommandGroupName>Commands`.
   - Completely unrelated commands need to be in their own file.
 - Make them public, sealed, partial classes of the Module they belong to.
+  - If they're, for example, in the Utility module, you'd do `public sealed partial class UtilityModule` inside of the `Utility` commands folder. Make sure the namespace is NOT `Volte.Commands.Modules.<ModuleNameHere>`!
 - Command methods MUST have a name, relevant aliases, a Description, and a Usage remark even if it doesn't take any arguments.
 - Command method must be `<CommandName>Async` and be a public async method returning [Task](https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=netcore-2.1) (where T is [`ActionResult`](https://github.com/GreemDev/Volte/blob/v3/src/Commands/Results/ActionResult.cs)).
   - If a command method doesn't do anything asynchronously, it may not be async. It needs to return a `Task.CompletedTask`, but still be a [Task<T>](https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=netcore-2.1) (where T is [`ActionResult`](https://github.com/GreemDev/Volte/blob/v3/src/Commands/Results/ActionResult.cs)) if that is the case.
