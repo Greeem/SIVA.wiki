@@ -1,5 +1,5 @@
 # Volte Wiki
-<img src="https://cdn.discordapp.com/avatars/320942091049893888/638519700ddfefc30186fc171370f6ad.png" width="120" height="120" />
+<img src="https://img.greemdev.net/uRqYnUnsfI/Volte_600x600.png" width="120" height="120" />
 
 ### [Home](https://github.com/GreemDev/Volte/wiki)
 
