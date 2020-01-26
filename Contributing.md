@@ -1,8 +1,10 @@
-Most trivial contributions are welcome. Fixing grammar, non-breaking changes, etc.
+Most trivial contributions are welcome. Fixing grammar (although my grammar is very good, accidents happen), non-breaking changes, etc.
 
 If you want to make a breaking change, e.g. renaming a GuildData property name, then you need to ask me on Discord. Easiest way to do so is to join my [Discord guild](https://discord.gg/H8bcFr2) and ask.
 If I say no, then the best idea is for you to not make that pull request, as the changes won't be accepted.
 Chances are, that if I say no I'm already planning to make it myself (and I have a specific way of doing so) or I don't want it in the bot.
+
+You don't need to ask for permission if I've said in my Discord guild that I want to add it. If you follow these guidelines, you're probably gonna be good.
 
 ## Do not make a Pull Request that completely nukes a dependency. 
 I.e. do not make a PR that removes Qmmands entirely because Discord.Commands exists. Hint: there's a reason why I don't use Discord.Commands. Plus, Discord.Commands was removed as a dependency in `V3.x`.
