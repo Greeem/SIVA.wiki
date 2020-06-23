@@ -1,5 +1,5 @@
 # Volte Wiki
-<img src="https://repository-images.githubusercontent.com/140997460/ed9bde00-ff5c-11e9-96b2-54dd31d73659" width="320" height="320" />
+<img src="https://i.greemdev.net/volte_bluewhitepink.png" width="320" height="320" />
 
 ### [Home](https://github.com/Ultz/Volte/wiki)
 Welcome to Volte's GitHub Wiki!
