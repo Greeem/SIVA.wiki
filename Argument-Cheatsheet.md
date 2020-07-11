@@ -1,4 +1,6 @@
-### This is a list of common command arguments used inside of Volte's commands. Use this to understand exactly what you need to provide the bot!
+A command argument wrapped in {} means that it is required. If it is wrapped in [], then it is optional and can be omitted.
+
+**This is a list of common command arguments used inside of Volte's commands. Use this to understand exactly what you need to provide the bot!**
 
 - [String](https://docs.microsoft.com/en-us/dotnet/api/system.string?view=netcore-3.1)
   - A series of characters, usually enclosed in quotation marks ""; though this is usually not required for Volte commands.
