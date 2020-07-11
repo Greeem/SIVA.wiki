@@ -6,6 +6,7 @@
 - [Features](https://github.com/GreemDev/Volte/wiki/Features)
 - [Contributing](https://github.com/GreemDev/Volte/wiki/Contributing)
 - [Setting Volte Up](https://github.com/GreemDev/Volte/wiki/Setting-Volte-Up)
+- [Argument Cheatsheet](https://github.com/Ultz/Volte/wiki/Argument-Cheatsheet)
 - Developers
   - Selfhost
     - [Windows](https://github.com/GreemDev/Volte/wiki/Windows)
