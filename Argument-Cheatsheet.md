@@ -8,6 +8,8 @@ A command argument wrapped in {} means that it is required. If it is wrapped in 
   - A true or false value. Can be provided as many other words, such as yes, enable, or even yeah for true.
 - [Int](https://docs.microsoft.com/en-us/dotnet/api/system.int32?view=netcore-3.1)
   - A 32-bit Integer. Just a standard number.
+- [RestUser](https://docs.stillu.cc/api/Discord.Rest.RestUser.html)
+  - A Discord User obtained from REST (because they may not be in the Guild anymore). Can be provided via ID only, unless they're still in your client's cache, in which case you can mention them.
 - [Member](https://docs.stillu.cc/api/Discord.WebSocket.SocketGuildUser.html)
   - A Discord User in a Guild context (aka Server Member). Can be provided via mention, user ID, username, nickname or username#tag.
 - [Role](https://docs.stillu.cc/api/Discord.WebSocket.SocketRole.html)
