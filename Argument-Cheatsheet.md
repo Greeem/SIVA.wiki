@@ -1,0 +1,20 @@
+### This is a list of common command arguments used inside of Volte's commands. Use this to understand exactly what you need to provide the bot!
+
+- [String](https://docs.microsoft.com/en-us/dotnet/api/system.string?view=netcore-3.1)
+  - A series of characters, usually enclosed in quotation marks ""; though this is usually not required for Volte commands.
+- [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean?view=netcore-3.1)
+  - A true or false value. Can be provided as many other words, such as yes, enable, or even yeah for true.
+- [Member](https://docs.stillu.cc/api/Discord.WebSocket.SocketGuildUser.html)
+  - A Discord User in a Guild context (aka Server Member). Can be provided via mention, user ID, username, nickname or username#tag.
+- [Role](https://docs.stillu.cc/api/Discord.WebSocket.SocketRole.html)
+  - A Discord Role. Can be provided via ID or name.
+- [Channel](https://docs.stillu.cc/api/Discord.WebSocket.SocketTextChannel.html)
+  - A Discord Text Channel. Can be provided via ID or name.
+- [Color](https://docs.stillu.cc/api/Discord.Color.html)
+  - A Discord Color. Can be provided via #hex code or an RGB value (separated by a single space).
+- [Tag](https://github.com/Ultz/Volte/blob/v3/src/Commands/TypeParsers/TagParser.cs)
+  - A Volte Tag. Can only be provided via name.
+- [Emote](https://docs.stillu.cc/api/Discord.IEmote.html)
+  - A Discord Emote or unicode emoji. Can be provided via using said emoji/emote.
+- [Guild](https://docs.stillu.cc/api/Discord.WebSocket.SocketGuild.html)
+  - A Discord Guild (Server). Typically used only in Owner commands. Can be provided via ID or name.
