@@ -6,6 +6,8 @@ A command argument wrapped in {} means that it is required. If it is wrapped in 
   - A series of characters, usually enclosed in quotation marks ""; though this is usually not required for Volte commands.
 - [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean?view=netcore-3.1)
   - A true or false value. Can be provided as many other words, such as yes, enable, or even yeah for true.
+- [Int](https://docs.microsoft.com/en-us/dotnet/api/system.int32?view=netcore-3.1)
+  - A 32-bit Integer. Just a standard number.
 - [Member](https://docs.stillu.cc/api/Discord.WebSocket.SocketGuildUser.html)
   - A Discord User in a Guild context (aka Server Member). Can be provided via mention, user ID, username, nickname or username#tag.
 - [Role](https://docs.stillu.cc/api/Discord.WebSocket.SocketRole.html)
