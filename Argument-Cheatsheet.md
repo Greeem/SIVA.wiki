@@ -23,6 +23,6 @@ A command argument wrapped in {} means that it is required. If it is wrapped in 
 - [Emote](https://docs.stillu.cc/api/Discord.IEmote.html)
   - A Discord Emote or unicode emoji. Can be provided via using said emoji/emote.
 - [Guild](https://docs.stillu.cc/api/Discord.WebSocket.SocketGuild.html)
-  - A Discord Guild (Server). Typically used only in Bot > Owner commands. Can be provided via ID or name.
+  - A Discord Guild (Server). Typically used only in **BotOwner** commands. Can be provided via ID or name.
 - [Ulong](https://docs.microsoft.com/en-us/dotnet/api/system.uint64?view=netcore-3.1)
   - A Discord Entity's ID. A 64-bit unsigned integer. [Can be obtained by enabling Developer Mode on Discord.](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-)
