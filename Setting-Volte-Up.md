@@ -3,8 +3,8 @@ You've come to the right place!
 
 Volte messages you basic instructions when you add it to your server (it messages the owner, not the person that invited it).
 
-AdminRole is required to be setup for anyone but the server owner to use admin commands. It locks those commands to the owner only, until that is setup, so to speak.
-ModRole is the same, but for moderation commands. Only the server owner can kick/ban/etc until that is configured. 
+Admin Role is required to be setup for anyone but the server owner to use admin commands. It locks those commands to the owner only, until that role is set.
+Mod Role is the same, but for moderation commands. Only the server owner can kick/ban/etc until that is configured (or admins, if admins have been configured by mods haven't). 
 Once it's configured, anyone with the proper roles can use their level of commands. If someone has the Admin role, but not the Moderator role, they'll be able to use the Admin commands as well as the Moderator commands since Admin is a "higher position" of power. Server owner has access to every module (except the BotOwner module, as that contains dangerous:tm: stuff, such as Eval, Shutdown, etc.)
 
 You can also set Admin and Mod roles to the same role if you only have one and not the other.
