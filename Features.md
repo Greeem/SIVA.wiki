@@ -9,7 +9,7 @@ Keep in mind: **Everything** here is togglable. You can use every feature, or yo
   - When you paste a Discord message URL in chat with this enabled, Volte will delete your message and show an embed containing the message that you linked to, provided Volte is in the guild where that message was sent.
     - Note: If it can't find the message, nothing happens. It only does something if the message you linked to is known to the bot.
 - Autorole       
-  - Give people roles right when they join your Discord guild.
+  - Give people roles right when they join your Discord.
 - Welcome        
   - Welcome new people when they join your guild. Completely customizable!
 - Moderation     
