@@ -20,7 +20,7 @@ A command argument wrapped in {} means that it is required. If it is wrapped in 
   - A Discord Text Channel. Can be provided via ID or name.
 - [Color](https://docs.discordnet.dev/api/Discord.Color.html)
   - A Discord Color. Can be provided via #hex code or an RGB value (separated by a single space).
-- [Tag](https://github.com/Ultz/Volte/blob/v3/src/Commands/TypeParsers/TagParser.cs)
+- [Tag](https://github.com/Polyhaze/Volte/blob/v4/src/Commands/Parsers/TagParser.cs)
   - A Volte Tag. Can only be provided via name.
 - [Emote](https://docs.discordnet.dev/api/Discord.Emote.html)
   - A Discord Emote. Can be provided via using said emote.
