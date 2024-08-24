@@ -11,7 +11,7 @@ Keep in mind: **Everything** here is togglable. You can use every feature, or yo
 - Autorole       
   - Give people roles right when they join your Discord.
 - Welcome        
-  - Welcome new people when they join your guild. Completely customizable!
+  - Welcome new people when they join your guild, with customizable message and embed color.
 - Moderation     
   - Ban, Kick, Softban, Warning, and more! Manage your members.
 - SelfRole       
