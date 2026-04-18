@@ -16,13 +16,14 @@ I.e. do not make a PR that removes Qmmands entirely because Discord.Commands exi
   - Completely unrelated commands need to be in their own file.
 - Make them public, sealed, partial classes of the Module they belong to.
   - If they're, for example, in the Utility module, you'd do `public sealed partial class UtilityModule` inside of the `Utility` commands folder. Make sure the namespace is NOT `Volte.Commands.Modules.<ModuleNameHere>`!
-- Command methods MUST have a name, relevant aliases, a Description, and a Usage remark even if it doesn't take any arguments.
-- Command method must be `<CommandName>Async` and be a public async method returning [Task<T>](https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=netcore-3.1) (where T is [`ActionResult`](https://github.com/GreemDev/Volte/blob/v3/src/Commands/Results/ActionResult.cs)).
-  - If a command method doesn't do anything asynchronously, it may not be async. It needs to return a `Task.FromResult()`, but still be a [Task<T>](https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=netcore-3.1) (where T is [`ActionResult`](https://github.com/GreemDev/Volte/blob/v3/src/Commands/Results/ActionResult.cs)) if that is the case.
+- Command methods MUST have a name, relevant aliases, and a Description.
+- Command method must be `<CommandName>Async` and be a public async method returning [Task<T>](https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-10.0) (where T is [`ActionResult`](https://github.com/Polyhaze/Volte/blob/v4/src/Bot/Systems/Commands/Text/Results/ActionResult.cs)).
+  - If a command method doesn't do anything asynchronously, it may not be async. It needs to return a `Task.FromResult()`, but still be a [Task<T>](https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task?view=net-10.0) (where T is [`ActionResult`](https://github.com/Polyhaze/Volte/blob/v4/src/Bot/Systems/Commands/Text/Results/ActionResult.cs)) if that is the case.
+  - You might not need to use `Task.FromResult`, as the result types have implicit conversions to that type. Try that first.
 - If a command is in the Moderator or Admin/AdminUtility module, you must use the `RequireGuildModerator` or `RequireGuildAdmin` attribute (respectively).
   - If the bot is doing any admin actions you must also include the `RequireBotGuildPermission` or `RequireBotChannelPermission` attribute.
 - If a command is in the BotOwner module, you must use the `RequireBotOwner` attribute. If this is omitted, the Pull Request WILL be rejected.
 - Commands must return an ActionResult as of V3. Do so by returning `Ok()`, `BadRequest()`, and `None()`.
-  - You can see the possible parameter values in the source code. None() does not take any arguments, ever, unless it's a lambda expression for separate logic (like in the [Ping command](https://github.com/Ultz/Volte/blob/v3/src/Commands/Modules/Utility/PingCommand.cs#L17-L32).)
+  - You can see the possible parameter values in the source code. None() does not take any arguments, ever, unless it's a lambda expression for separate logic (like in the [Ping command](https://github.com/Polyhaze/Volte/blob/v4/src/Bot/Systems/Commands/Text/Modules/Utility/PingCommand.cs).)
 
-An example of a fully-compliant command can be found [here](https://github.com/Ultz/Volte/blob/v3/src/Commands/Modules/Utility/BigEmojiCommand.cs).
+An example of a fully-compliant command can be found [here](https://github.com/Polyhaze/Volte/blob/v4/src/Bot/Systems/Commands/Text/Modules/Utility/EmojiCommands.cs).
